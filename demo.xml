@@ -790,10 +790,10 @@
 		<wp:post_type>page</wp:post_type>
 		<wp:comment_status>closed</wp:comment_status>
 		<content:encoded><![CDATA[<!-- wp:paragraph -->
-<p>All projects in a three-column grid with filter, sorting, search and AJAX pagination.</p>
+<p>All projects in a grid with filter, sorting, search and AJAX pagination.</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:sparrow-portfolio/grid {"align":"wide","postsPerPage":9,"columns":3,"showFilter":true,"showFilterCounter":true,"filterAllText":"All","showSortControl":true,"showSearch":true,"showPagination":true,"ajaxEnabled":true,"filterStyle":"chips","sortStyle":"chips","paginationStyle":"chips","thumbnailAspectRatio":"portrait","hoverEffect":"zoom-in","showDate":false} /-->]]></content:encoded>
+<!-- wp:sparrow-portfolio/grid {"align":"wide","postsPerPage":9,"showFilter":true,"showPagination":true,"ajaxEnabled":true,"showSortControl":true,"showSearch":true,"showToolbarDivider":false,"filterStyle":"chips","thumbnailRadius":{"topLeft":"24px","topRight":"24px","bottomLeft":"24px","bottomRight":"24px"},"hoverEffect":"zoom-out","metaGap":"8px","metaPadding":{"top":"16px","right":"","bottom":"","left":""},"titleFontSize":"22px","titleLetterSpacing":"-0.01em","titleFontFamily":"Inter","titleFontWeight":"500","categoryFontSize":"13px","dateColor":"#6b6b6b","dateFontSize":"14px","categoryRadius":"6px"} /-->]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
 	</item>
 	<item>
@@ -808,10 +808,10 @@
 		<wp:post_type>page</wp:post_type>
 		<wp:comment_status>closed</wp:comment_status>
 		<content:encoded><![CDATA[<!-- wp:paragraph -->
-<p>The same projects in a Masonry layout that keeps each image in its own proportions, with a Load More button.</p>
+<p>A Masonry layout that keeps each image in its own proportions, with filter, search and a Load More button.</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:sparrow-portfolio/grid {"align":"wide","layoutType":"masonry","postsPerPage":8,"columns":3,"showFilter":true,"filterAllText":"All Projects","filterStyle":"underline","showPagination":true,"paginationType":"loadmore","paginationAlignment":"center","ajaxEnabled":true,"hoverEffect":"grayscale","showDate":false} /-->]]></content:encoded>
+<!-- wp:sparrow-portfolio/grid {"align":"wide","postsPerPage":9,"showFilter":true,"showPagination":true,"ajaxEnabled":true,"paginationType":"loadmore","showSearch":true,"toolbarPosition":"left","showToolbarDivider":false,"sortDisplayType":"list","layoutType":"masonry","gap":"40px","thumbnailRadius":{"topLeft":"24px","topRight":"24px","bottomLeft":"24px","bottomRight":"24px"},"hoverEffect":"darken","metaInfoPosition":"right","metaGap":"8px","metaPadding":{"top":"16px","right":"","bottom":"","left":""},"titleFontSize":"20px","titleLetterSpacing":"-0.01em","titleFontFamily":"Inter","titleFontWeight":"500","categoryFontSize":"13px","showDate":false,"dateColor":"#6b6b6b","dateFontSize":"14px","categoryRadius":"6px"} /-->]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
 	</item>
 	<item>
@@ -826,10 +826,10 @@
 		<wp:post_type>page</wp:post_type>
 		<wp:comment_status>closed</wp:comment_status>
 		<content:encoded><![CDATA[<!-- wp:paragraph -->
-<p>A List layout with dividers, category and date, ordered by title.</p>
+<p>A List layout with category and date, filter with counters, sorting, search and Load More.</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:sparrow-portfolio/grid {"align":"wide","layoutType":"list","postsPerPage":10,"orderBy":"title","order":"asc","showFilter":true,"filterStyle":"outlined","showPagination":true,"ajaxEnabled":true,"paginationStyle":"outlined"} /-->]]></content:encoded>
+<!-- wp:sparrow-portfolio/grid {"align":"wide","postsPerPage":9,"showFilter":true,"showPagination":true,"ajaxEnabled":true,"showFilterCounter":true,"paginationType":"loadmore","showSortControl":true,"showSearch":true,"searchRadius":8,"searchButtonRadius":8,"sortRadius":8,"showToolbarDivider":false,"filterStyle":"outlined","layoutType":"list","gap":"40px","thumbnailRadius":{"topLeft":"24px","topRight":"24px","bottomLeft":"24px","bottomRight":"24px"},"hoverEffect":"darken","metaInfoPosition":"right","metaGap":"8px","metaPadding":{"top":"16px","right":"","bottom":"","left":""},"categoryColor":"#6b6b6b","titleFontSize":"28px","titleLetterSpacing":"0em","titleFontFamily":"Inter","titleFontWeight":"700","categoryFontSize":"14px","categoryFontFamily":"Inter","categoryFontWeight":"400","dateSpacing":"40px","dateColor":"#6b6b6b","dateFontSize":"14px","categoryRadius":"6px","hideOn":{"sort":["tablet","mobile"]}} /-->]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
 	</item>
 	<item>
@@ -844,10 +844,10 @@
 		<wp:post_type>page</wp:post_type>
 		<wp:comment_status>closed</wp:comment_status>
 		<content:encoded><![CDATA[<!-- wp:paragraph -->
-<p>A Carousel layout with loop, autoplay and centered slides.</p>
+<p>A Carousel layout with arrows and portrait thumbnails.</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:sparrow-portfolio/grid {"align":"wide","layoutType":"slider","postsPerPage":10,"columns":3,"sliderLoop":true,"sliderAutoplay":true,"sliderAutoplayDelay":3500,"sliderSpeed":600,"sliderCentered":true,"thumbnailAspectRatio":"landscape","metaPosition":"overlay","metaAlign":"bottom-left","showDate":false} /-->]]></content:encoded>
+<!-- wp:sparrow-portfolio/grid {"align":"wide","postsPerPage":9,"showFilter":true,"showPagination":true,"ajaxEnabled":true,"showFilterCounter":true,"paginationType":"loadmore","showSortControl":true,"showSearch":true,"searchRadius":8,"searchButtonRadius":8,"sortRadius":8,"showToolbarDivider":false,"filterStyle":"outlined","layoutType":"slider","gap":"40px","sliderNavStyle":"sides","sliderShowProgress":false,"thumbnailAspectRatio":"portrait","thumbnailRadius":{"topLeft":"24px","topRight":"24px","bottomLeft":"24px","bottomRight":"24px"},"hoverEffect":"zoom-in","metaGap":"8px","metaPadding":{"top":"16px","right":"","bottom":"16px","left":""},"titleFontSize":"28px","titleLetterSpacing":"0em","titleFontFamily":"Inter","titleFontWeight":"700","categoryFontSize":"11px","categoryFontFamily":"Inter","categoryFontWeight":"400","dateSpacing":"40px","dateColor":"#6b6b6b","dateFontSize":"14px","categoryRadius":"14px","hideOn":{"sort":["tablet","mobile"]}} /-->]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
 	</item>
 </channel>

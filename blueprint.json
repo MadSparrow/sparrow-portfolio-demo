@@ -1,0 +1,44 @@
+{
+	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
+	"landingPage": "/",
+	"preferredVersions": {
+		"php": "8.3",
+		"wp": "latest"
+	},
+	"features": {
+		"networking": true
+	},
+	"steps": [
+		{
+			"step": "login"
+		},
+		{
+			"step": "setSiteOptions",
+			"options": {
+				"blogname": "Sparrow Portfolio Demo",
+				"blogdescription": "Live Preview"
+			}
+		},
+		{
+			"step": "installPlugin",
+			"pluginData": {
+				"resource": "wordpress.org/plugins",
+				"slug": "sparrow-portfolio"
+			},
+			"options": {
+				"activate": true
+			}
+		},
+		{
+			"step": "importWxr",
+			"file": {
+				"resource": "url",
+				"url": "https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/demo.xml"
+			}
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php require '/wordpress/wp-load.php'; $p = get_page_by_path( 'grid' ); if ( $p ) { update_option( 'show_on_front', 'page' ); update_option( 'page_on_front', $p->ID ); } foreach ( array( 'sample-page', 'hello-world' ) as $s ) { $x = get_page_by_path( $s, OBJECT, array( 'page', 'post' ) ); if ( $x ) { wp_delete_post( $x->ID, true ); } } update_option( 'permalink_structure', '/%postname%/' ); flush_rewrite_rules();"
+		}
+	]
+}

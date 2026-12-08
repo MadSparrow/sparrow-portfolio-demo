@@ -1,0 +1,854 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+	<title>Sparrow Portfolio Demo</title>
+	<link>https://example.com</link>
+	<language>en-US</language>
+	<wp:wxr_version>1.2</wp:wxr_version>
+	<wp:base_site_url>https://example.com</wp:base_site_url>
+	<wp:base_blog_url>https://example.com</wp:base_blog_url>
+	<wp:author>
+		<wp:author_id>1</wp:author_id>
+		<wp:author_login><![CDATA[admin]]></wp:author_login>
+		<wp:author_display_name><![CDATA[admin]]></wp:author_display_name>
+	</wp:author>
+	<wp:term>
+		<wp:term_id>10</wp:term_id>
+		<wp:term_taxonomy>portfolios_categories</wp:term_taxonomy>
+		<wp:term_slug>product</wp:term_slug>
+		<wp:term_name><![CDATA[Product]]></wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>11</wp:term_id>
+		<wp:term_taxonomy>portfolios_categories</wp:term_taxonomy>
+		<wp:term_slug>branding</wp:term_slug>
+		<wp:term_name><![CDATA[Branding]]></wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>12</wp:term_id>
+		<wp:term_taxonomy>portfolios_categories</wp:term_taxonomy>
+		<wp:term_slug>digital</wp:term_slug>
+		<wp:term_name><![CDATA[Digital]]></wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>13</wp:term_id>
+		<wp:term_taxonomy>portfolios_categories</wp:term_taxonomy>
+		<wp:term_slug>architecture</wp:term_slug>
+		<wp:term_name><![CDATA[Architecture]]></wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>14</wp:term_id>
+		<wp:term_taxonomy>portfolios_categories</wp:term_taxonomy>
+		<wp:term_slug>3d-art</wp:term_slug>
+		<wp:term_name><![CDATA[3D Art]]></wp:term_name>
+	</wp:term>
+	<item>
+		<title>Crema Espresso Machine</title>
+		<wp:post_id>100</wp:post_id>
+		<wp:post_date>2026-01-12 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-01-12 10:00:00</wp:post_date_gmt>
+		<wp:post_name>crema-espresso-machine-image</wp:post_name>
+		<wp:status>inherit</wp:status>
+		<wp:post_parent>101</wp:post_parent>
+		<wp:post_type>attachment</wp:post_type>
+		<wp:attachment_url>https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Espresso_machine_on_gray_background.webp</wp:attachment_url>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Espresso_machine_on_gray_background.webp</guid>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+	</item>
+	<item>
+		<title>Crema Espresso Machine</title>
+		<wp:post_id>101</wp:post_id>
+		<wp:post_date>2026-01-12 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-01-12 10:00:00</wp:post_date_gmt>
+		<wp:post_name>crema-espresso-machine</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>portfolios</wp:post_type>
+		<wp:comment_status>closed</wp:comment_status>
+		<category domain="portfolios_categories" nicename="product"><![CDATA[Product]]></category>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>A compact espresso machine with a single brushed-steel body and one dial for every step, from grind to pour.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Espresso_machine_on_gray_background.webp" alt="Crema Espresso Machine"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>This is demo content for the Sparrow Portfolio plugin. Edit this project under Portfolio → All Projects, or open a page and select the portfolio block to change its layout and style.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:postmeta>
+			<wp:meta_key>_thumbnail_id</wp:meta_key>
+			<wp:meta_value>100</wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title>Pulse Runner</title>
+		<wp:post_id>102</wp:post_id>
+		<wp:post_date>2026-01-21 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-01-21 10:00:00</wp:post_date_gmt>
+		<wp:post_name>pulse-runner-image</wp:post_name>
+		<wp:status>inherit</wp:status>
+		<wp:post_parent>103</wp:post_parent>
+		<wp:post_type>attachment</wp:post_type>
+		<wp:attachment_url>https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Futuristic_running_shoe_floating.webp</wp:attachment_url>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Futuristic_running_shoe_floating.webp</guid>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+	</item>
+	<item>
+		<title>Pulse Runner</title>
+		<wp:post_id>103</wp:post_id>
+		<wp:post_date>2026-01-21 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-01-21 10:00:00</wp:post_date_gmt>
+		<wp:post_name>pulse-runner</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>1</wp:menu_order>
+		<wp:post_type>portfolios</wp:post_type>
+		<wp:comment_status>closed</wp:comment_status>
+		<category domain="portfolios_categories" nicename="product"><![CDATA[Product]]></category>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>A lightweight running shoe built around a one-piece knit upper and a responsive foam sole.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Futuristic_running_shoe_floating.webp" alt="Pulse Runner"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>This is demo content for the Sparrow Portfolio plugin. Edit this project under Portfolio → All Projects, or open a page and select the portfolio block to change its layout and style.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:postmeta>
+			<wp:meta_key>_thumbnail_id</wp:meta_key>
+			<wp:meta_value>102</wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title>Noir Audio</title>
+		<wp:post_id>104</wp:post_id>
+		<wp:post_date>2026-01-30 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-01-30 10:00:00</wp:post_date_gmt>
+		<wp:post_name>noir-audio-image</wp:post_name>
+		<wp:status>inherit</wp:status>
+		<wp:post_parent>105</wp:post_parent>
+		<wp:post_type>attachment</wp:post_type>
+		<wp:attachment_url>https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Matte_black_wireless_headphones.webp</wp:attachment_url>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Matte_black_wireless_headphones.webp</guid>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+	</item>
+	<item>
+		<title>Noir Audio</title>
+		<wp:post_id>105</wp:post_id>
+		<wp:post_date>2026-01-30 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-01-30 10:00:00</wp:post_date_gmt>
+		<wp:post_name>noir-audio</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>2</wp:menu_order>
+		<wp:post_type>portfolios</wp:post_type>
+		<wp:comment_status>closed</wp:comment_status>
+		<category domain="portfolios_categories" nicename="product"><![CDATA[Product]]></category>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Wireless headphones in matte black, with soft memory-foam cushions and touch controls hidden in the ear cups.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Matte_black_wireless_headphones.webp" alt="Noir Audio"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>This is demo content for the Sparrow Portfolio plugin. Edit this project under Portfolio → All Projects, or open a page and select the portfolio block to change its layout and style.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:postmeta>
+			<wp:meta_key>_thumbnail_id</wp:meta_key>
+			<wp:meta_value>104</wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title>Meridian Watch</title>
+		<wp:post_id>106</wp:post_id>
+		<wp:post_date>2026-02-08 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-02-08 10:00:00</wp:post_date_gmt>
+		<wp:post_name>meridian-watch-image</wp:post_name>
+		<wp:status>inherit</wp:status>
+		<wp:post_parent>107</wp:post_parent>
+		<wp:post_type>attachment</wp:post_type>
+		<wp:attachment_url>https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Minimalist_luxury_wristwatch.webp</wp:attachment_url>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Minimalist_luxury_wristwatch.webp</guid>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+	</item>
+	<item>
+		<title>Meridian Watch</title>
+		<wp:post_id>107</wp:post_id>
+		<wp:post_date>2026-02-08 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-02-08 10:00:00</wp:post_date_gmt>
+		<wp:post_name>meridian-watch</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>3</wp:menu_order>
+		<wp:post_type>portfolios</wp:post_type>
+		<wp:comment_status>closed</wp:comment_status>
+		<category domain="portfolios_categories" nicename="product"><![CDATA[Product]]></category>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>A quiet dress watch with a clean dial, slim case and a strap that ages with its owner.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Minimalist_luxury_wristwatch.webp" alt="Meridian Watch"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>This is demo content for the Sparrow Portfolio plugin. Edit this project under Portfolio → All Projects, or open a page and select the portfolio block to change its layout and style.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:postmeta>
+			<wp:meta_key>_thumbnail_id</wp:meta_key>
+			<wp:meta_value>106</wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title>Stem Ceramics</title>
+		<wp:post_id>108</wp:post_id>
+		<wp:post_date>2026-02-17 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-02-17 10:00:00</wp:post_date_gmt>
+		<wp:post_name>stem-ceramics-image</wp:post_name>
+		<wp:status>inherit</wp:status>
+		<wp:post_parent>109</wp:post_parent>
+		<wp:post_type>attachment</wp:post_type>
+		<wp:attachment_url>https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Ceramic_vase_with_botanical_stem.webp</wp:attachment_url>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Ceramic_vase_with_botanical_stem.webp</guid>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+	</item>
+	<item>
+		<title>Stem Ceramics</title>
+		<wp:post_id>109</wp:post_id>
+		<wp:post_date>2026-02-17 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-02-17 10:00:00</wp:post_date_gmt>
+		<wp:post_name>stem-ceramics</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>4</wp:menu_order>
+		<wp:post_type>portfolios</wp:post_type>
+		<wp:comment_status>closed</wp:comment_status>
+		<category domain="portfolios_categories" nicename="product"><![CDATA[Product]]></category>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>A series of hand-thrown vases designed to hold a single stem and look complete on their own.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Ceramic_vase_with_botanical_stem.webp" alt="Stem Ceramics"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>This is demo content for the Sparrow Portfolio plugin. Edit this project under Portfolio → All Projects, or open a page and select the portfolio block to change its layout and style.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:postmeta>
+			<wp:meta_key>_thumbnail_id</wp:meta_key>
+			<wp:meta_value>108</wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title>Apex Wheel</title>
+		<wp:post_id>110</wp:post_id>
+		<wp:post_date>2026-02-26 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-02-26 10:00:00</wp:post_date_gmt>
+		<wp:post_name>apex-wheel-image</wp:post_name>
+		<wp:status>inherit</wp:status>
+		<wp:post_parent>111</wp:post_parent>
+		<wp:post_type>attachment</wp:post_type>
+		<wp:attachment_url>https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Sports_car_wheel_and_brake.webp</wp:attachment_url>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Sports_car_wheel_and_brake.webp</guid>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+	</item>
+	<item>
+		<title>Apex Wheel</title>
+		<wp:post_id>111</wp:post_id>
+		<wp:post_date>2026-02-26 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-02-26 10:00:00</wp:post_date_gmt>
+		<wp:post_name>apex-wheel</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>5</wp:menu_order>
+		<wp:post_type>portfolios</wp:post_type>
+		<wp:comment_status>closed</wp:comment_status>
+		<category domain="portfolios_categories" nicename="product"><![CDATA[Product]]></category>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Forged wheel and brake caliper design for a limited track edition, shaped by airflow and weight.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Sports_car_wheel_and_brake.webp" alt="Apex Wheel"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>This is demo content for the Sparrow Portfolio plugin. Edit this project under Portfolio → All Projects, or open a page and select the portfolio block to change its layout and style.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:postmeta>
+			<wp:meta_key>_thumbnail_id</wp:meta_key>
+			<wp:meta_value>110</wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title>Kora Packaging</title>
+		<wp:post_id>112</wp:post_id>
+		<wp:post_date>2026-03-07 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-03-07 10:00:00</wp:post_date_gmt>
+		<wp:post_name>kora-packaging-image</wp:post_name>
+		<wp:status>inherit</wp:status>
+		<wp:post_parent>113</wp:post_parent>
+		<wp:post_type>attachment</wp:post_type>
+		<wp:attachment_url>https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Minimalist_packaging_design_with.webp</wp:attachment_url>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Minimalist_packaging_design_with.webp</guid>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+	</item>
+	<item>
+		<title>Kora Packaging</title>
+		<wp:post_id>113</wp:post_id>
+		<wp:post_date>2026-03-07 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-03-07 10:00:00</wp:post_date_gmt>
+		<wp:post_name>kora-packaging</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>6</wp:menu_order>
+		<wp:post_type>portfolios</wp:post_type>
+		<wp:comment_status>closed</wp:comment_status>
+		<category domain="portfolios_categories" nicename="branding"><![CDATA[Branding]]></category>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Packaging system for a skincare brand: recycled board, one accent color and a typographic layout that scales across the range.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Minimalist_packaging_design_with.webp" alt="Kora Packaging"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>This is demo content for the Sparrow Portfolio plugin. Edit this project under Portfolio → All Projects, or open a page and select the portfolio block to change its layout and style.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:postmeta>
+			<wp:meta_key>_thumbnail_id</wp:meta_key>
+			<wp:meta_value>112</wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title>Low Tide Vinyl</title>
+		<wp:post_id>114</wp:post_id>
+		<wp:post_date>2026-03-16 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-03-16 10:00:00</wp:post_date_gmt>
+		<wp:post_name>low-tide-vinyl-image</wp:post_name>
+		<wp:status>inherit</wp:status>
+		<wp:post_parent>115</wp:post_parent>
+		<wp:post_type>attachment</wp:post_type>
+		<wp:attachment_url>https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Minimalist_vinyl_record_sleeve.webp</wp:attachment_url>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Minimalist_vinyl_record_sleeve.webp</guid>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+	</item>
+	<item>
+		<title>Low Tide Vinyl</title>
+		<wp:post_id>115</wp:post_id>
+		<wp:post_date>2026-03-16 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-03-16 10:00:00</wp:post_date_gmt>
+		<wp:post_name>low-tide-vinyl</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>7</wp:menu_order>
+		<wp:post_type>portfolios</wp:post_type>
+		<wp:comment_status>closed</wp:comment_status>
+		<category domain="portfolios_categories" nicename="branding"><![CDATA[Branding]]></category>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Sleeve and label design for an ambient record, built from a single photograph and generous negative space.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Minimalist_vinyl_record_sleeve.webp" alt="Low Tide Vinyl"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>This is demo content for the Sparrow Portfolio plugin. Edit this project under Portfolio → All Projects, or open a page and select the portfolio block to change its layout and style.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:postmeta>
+			<wp:meta_key>_thumbnail_id</wp:meta_key>
+			<wp:meta_value>114</wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title>Form Poster Series</title>
+		<wp:post_id>116</wp:post_id>
+		<wp:post_date>2026-03-25 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-03-25 10:00:00</wp:post_date_gmt>
+		<wp:post_name>form-poster-series-image</wp:post_name>
+		<wp:status>inherit</wp:status>
+		<wp:post_parent>117</wp:post_parent>
+		<wp:post_type>attachment</wp:post_type>
+		<wp:attachment_url>https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Modern_graphic_design_poster.webp</wp:attachment_url>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Modern_graphic_design_poster.webp</guid>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+	</item>
+	<item>
+		<title>Form Poster Series</title>
+		<wp:post_id>117</wp:post_id>
+		<wp:post_date>2026-03-25 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-03-25 10:00:00</wp:post_date_gmt>
+		<wp:post_name>form-poster-series</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>8</wp:menu_order>
+		<wp:post_type>portfolios</wp:post_type>
+		<wp:comment_status>closed</wp:comment_status>
+		<category domain="portfolios_categories" nicename="branding"><![CDATA[Branding]]></category>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>A poster series for a design festival, where every edition reuses the same grid with a new shape.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Modern_graphic_design_poster.webp" alt="Form Poster Series"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>This is demo content for the Sparrow Portfolio plugin. Edit this project under Portfolio → All Projects, or open a page and select the portfolio block to change its layout and style.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:postmeta>
+			<wp:meta_key>_thumbnail_id</wp:meta_key>
+			<wp:meta_value>116</wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title>Orbit Dashboard</title>
+		<wp:post_id>118</wp:post_id>
+		<wp:post_date>2026-04-03 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-04-03 10:00:00</wp:post_date_gmt>
+		<wp:post_name>orbit-dashboard-image</wp:post_name>
+		<wp:status>inherit</wp:status>
+		<wp:post_parent>119</wp:post_parent>
+		<wp:post_type>attachment</wp:post_type>
+		<wp:attachment_url>https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Dashboard_UI_on_laptop_screen.webp</wp:attachment_url>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Dashboard_UI_on_laptop_screen.webp</guid>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+	</item>
+	<item>
+		<title>Orbit Dashboard</title>
+		<wp:post_id>119</wp:post_id>
+		<wp:post_date>2026-04-03 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-04-03 10:00:00</wp:post_date_gmt>
+		<wp:post_name>orbit-dashboard</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>9</wp:menu_order>
+		<wp:post_type>portfolios</wp:post_type>
+		<wp:comment_status>closed</wp:comment_status>
+		<category domain="portfolios_categories" nicename="digital"><![CDATA[Digital]]></category>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>An analytics dashboard that puts the three numbers a team checks every morning above everything else.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Dashboard_UI_on_laptop_screen.webp" alt="Orbit Dashboard"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>This is demo content for the Sparrow Portfolio plugin. Edit this project under Portfolio → All Projects, or open a page and select the portfolio block to change its layout and style.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:postmeta>
+			<wp:meta_key>_thumbnail_id</wp:meta_key>
+			<wp:meta_value>118</wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title>Fieldnote App</title>
+		<wp:post_id>120</wp:post_id>
+		<wp:post_date>2026-04-12 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-04-12 10:00:00</wp:post_date_gmt>
+		<wp:post_name>fieldnote-app-image</wp:post_name>
+		<wp:status>inherit</wp:status>
+		<wp:post_parent>121</wp:post_parent>
+		<wp:post_type>attachment</wp:post_type>
+		<wp:attachment_url>https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Mobile_app_interface_mockup_design.webp</wp:attachment_url>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Mobile_app_interface_mockup_design.webp</guid>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+	</item>
+	<item>
+		<title>Fieldnote App</title>
+		<wp:post_id>121</wp:post_id>
+		<wp:post_date>2026-04-12 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-04-12 10:00:00</wp:post_date_gmt>
+		<wp:post_name>fieldnote-app</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>10</wp:menu_order>
+		<wp:post_type>portfolios</wp:post_type>
+		<wp:comment_status>closed</wp:comment_status>
+		<category domain="portfolios_categories" nicename="digital"><![CDATA[Digital]]></category>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>A note-taking app for field researchers, with offline sync, voice notes and location tags.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Mobile_app_interface_mockup_design.webp" alt="Fieldnote App"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>This is demo content for the Sparrow Portfolio plugin. Edit this project under Portfolio → All Projects, or open a page and select the portfolio block to change its layout and style.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:postmeta>
+			<wp:meta_key>_thumbnail_id</wp:meta_key>
+			<wp:meta_value>120</wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title>Monolith House</title>
+		<wp:post_id>122</wp:post_id>
+		<wp:post_date>2026-04-21 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-04-21 10:00:00</wp:post_date_gmt>
+		<wp:post_name>monolith-house-image</wp:post_name>
+		<wp:status>inherit</wp:status>
+		<wp:post_parent>123</wp:post_parent>
+		<wp:post_type>attachment</wp:post_type>
+		<wp:attachment_url>https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Brutalist_building_with_red_accent.webp</wp:attachment_url>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Brutalist_building_with_red_accent.webp</guid>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+	</item>
+	<item>
+		<title>Monolith House</title>
+		<wp:post_id>123</wp:post_id>
+		<wp:post_date>2026-04-21 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-04-21 10:00:00</wp:post_date_gmt>
+		<wp:post_name>monolith-house</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>11</wp:menu_order>
+		<wp:post_type>portfolios</wp:post_type>
+		<wp:comment_status>closed</wp:comment_status>
+		<category domain="portfolios_categories" nicename="architecture"><![CDATA[Architecture]]></category>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>A concrete residence on a hillside, opened up by one red steel element that marks the entrance.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Brutalist_building_with_red_accent.webp" alt="Monolith House"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>This is demo content for the Sparrow Portfolio plugin. Edit this project under Portfolio → All Projects, or open a page and select the portfolio block to change its layout and style.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:postmeta>
+			<wp:meta_key>_thumbnail_id</wp:meta_key>
+			<wp:meta_value>122</wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title>Helix Stair</title>
+		<wp:post_id>124</wp:post_id>
+		<wp:post_date>2026-04-30 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-04-30 10:00:00</wp:post_date_gmt>
+		<wp:post_name>helix-stair-image</wp:post_name>
+		<wp:status>inherit</wp:status>
+		<wp:post_parent>125</wp:post_parent>
+		<wp:post_type>attachment</wp:post_type>
+		<wp:attachment_url>https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Spiral_staircase_with_red_handrail.webp</wp:attachment_url>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Spiral_staircase_with_red_handrail.webp</guid>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+	</item>
+	<item>
+		<title>Helix Stair</title>
+		<wp:post_id>125</wp:post_id>
+		<wp:post_date>2026-04-30 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-04-30 10:00:00</wp:post_date_gmt>
+		<wp:post_name>helix-stair</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>12</wp:menu_order>
+		<wp:post_type>portfolios</wp:post_type>
+		<wp:comment_status>closed</wp:comment_status>
+		<category domain="portfolios_categories" nicename="architecture"><![CDATA[Architecture]]></category>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>A sculptural spiral staircase connecting three floors of a gallery, with a continuous red handrail.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Spiral_staircase_with_red_handrail.webp" alt="Helix Stair"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>This is demo content for the Sparrow Portfolio plugin. Edit this project under Portfolio → All Projects, or open a page and select the portfolio block to change its layout and style.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:postmeta>
+			<wp:meta_key>_thumbnail_id</wp:meta_key>
+			<wp:meta_value>124</wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title>Ember Studio</title>
+		<wp:post_id>126</wp:post_id>
+		<wp:post_date>2026-05-09 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-05-09 10:00:00</wp:post_date_gmt>
+		<wp:post_name>ember-studio-image</wp:post_name>
+		<wp:status>inherit</wp:status>
+		<wp:post_parent>127</wp:post_parent>
+		<wp:post_type>attachment</wp:post_type>
+		<wp:attachment_url>https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Dark_workspace_with_red_chair.webp</wp:attachment_url>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Dark_workspace_with_red_chair.webp</guid>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+	</item>
+	<item>
+		<title>Ember Studio</title>
+		<wp:post_id>127</wp:post_id>
+		<wp:post_date>2026-05-09 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-05-09 10:00:00</wp:post_date_gmt>
+		<wp:post_name>ember-studio</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>13</wp:menu_order>
+		<wp:post_type>portfolios</wp:post_type>
+		<wp:comment_status>closed</wp:comment_status>
+		<category domain="portfolios_categories" nicename="architecture"><![CDATA[Architecture]]></category>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Interior for a small design studio: dark surfaces, warm light and a single statement chair.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Dark_workspace_with_red_chair.webp" alt="Ember Studio"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>This is demo content for the Sparrow Portfolio plugin. Edit this project under Portfolio → All Projects, or open a page and select the portfolio block to change its layout and style.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:postmeta>
+			<wp:meta_key>_thumbnail_id</wp:meta_key>
+			<wp:meta_value>126</wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title>Charcoal Silk</title>
+		<wp:post_id>128</wp:post_id>
+		<wp:post_date>2026-05-18 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-05-18 10:00:00</wp:post_date_gmt>
+		<wp:post_name>charcoal-silk-image</wp:post_name>
+		<wp:status>inherit</wp:status>
+		<wp:post_parent>129</wp:post_parent>
+		<wp:post_type>attachment</wp:post_type>
+		<wp:attachment_url>https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Charcoal_silk_waves_with_light.webp</wp:attachment_url>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Charcoal_silk_waves_with_light.webp</guid>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+	</item>
+	<item>
+		<title>Charcoal Silk</title>
+		<wp:post_id>129</wp:post_id>
+		<wp:post_date>2026-05-18 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-05-18 10:00:00</wp:post_date_gmt>
+		<wp:post_name>charcoal-silk</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>14</wp:menu_order>
+		<wp:post_type>portfolios</wp:post_type>
+		<wp:comment_status>closed</wp:comment_status>
+		<category domain="portfolios_categories" nicename="3d-art"><![CDATA[3D Art]]></category>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>A study of light moving across folded fabric, rendered as a series of stills and short loops.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Charcoal_silk_waves_with_light.webp" alt="Charcoal Silk"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>This is demo content for the Sparrow Portfolio plugin. Edit this project under Portfolio → All Projects, or open a page and select the portfolio block to change its layout and style.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:postmeta>
+			<wp:meta_key>_thumbnail_id</wp:meta_key>
+			<wp:meta_value>128</wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title>Crimson Orbit</title>
+		<wp:post_id>130</wp:post_id>
+		<wp:post_date>2026-05-27 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-05-27 10:00:00</wp:post_date_gmt>
+		<wp:post_name>crimson-orbit-image</wp:post_name>
+		<wp:status>inherit</wp:status>
+		<wp:post_parent>131</wp:post_parent>
+		<wp:post_type>attachment</wp:post_type>
+		<wp:attachment_url>https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Charcoal_spheres_and_crimson_ring.webp</wp:attachment_url>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Charcoal_spheres_and_crimson_ring.webp</guid>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+	</item>
+	<item>
+		<title>Crimson Orbit</title>
+		<wp:post_id>131</wp:post_id>
+		<wp:post_date>2026-05-27 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-05-27 10:00:00</wp:post_date_gmt>
+		<wp:post_name>crimson-orbit</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>15</wp:menu_order>
+		<wp:post_type>portfolios</wp:post_type>
+		<wp:comment_status>closed</wp:comment_status>
+		<category domain="portfolios_categories" nicename="3d-art"><![CDATA[3D Art]]></category>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Abstract 3D composition exploring balance between heavy spheres and a thin glowing ring.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Charcoal_spheres_and_crimson_ring.webp" alt="Crimson Orbit"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>This is demo content for the Sparrow Portfolio plugin. Edit this project under Portfolio → All Projects, or open a page and select the portfolio block to change its layout and style.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:postmeta>
+			<wp:meta_key>_thumbnail_id</wp:meta_key>
+			<wp:meta_value>130</wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title>Signal Sculpture</title>
+		<wp:post_id>132</wp:post_id>
+		<wp:post_date>2026-06-05 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-06-05 10:00:00</wp:post_date_gmt>
+		<wp:post_name>signal-sculpture-image</wp:post_name>
+		<wp:status>inherit</wp:status>
+		<wp:post_parent>133</wp:post_parent>
+		<wp:post_type>attachment</wp:post_type>
+		<wp:attachment_url>https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Geometric_sculpture_glowing_red.webp</wp:attachment_url>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Geometric_sculpture_glowing_red.webp</guid>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+	</item>
+	<item>
+		<title>Signal Sculpture</title>
+		<wp:post_id>133</wp:post_id>
+		<wp:post_date>2026-06-05 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-06-05 10:00:00</wp:post_date_gmt>
+		<wp:post_name>signal-sculpture</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>16</wp:menu_order>
+		<wp:post_type>portfolios</wp:post_type>
+		<wp:comment_status>closed</wp:comment_status>
+		<category domain="portfolios_categories" nicename="3d-art"><![CDATA[3D Art]]></category>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>A geometric light sculpture made for a lobby installation, shown here as a set of 3D renders.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/MadSparrow/sparrow-portfolio-demo/main/images/Geometric_sculpture_glowing_red.webp" alt="Signal Sculpture"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>This is demo content for the Sparrow Portfolio plugin. Edit this project under Portfolio → All Projects, or open a page and select the portfolio block to change its layout and style.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:postmeta>
+			<wp:meta_key>_thumbnail_id</wp:meta_key>
+			<wp:meta_value>132</wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title>Grid</title>
+		<wp:post_id>134</wp:post_id>
+		<wp:post_date>2026-12-01 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-12-01 10:00:00</wp:post_date_gmt>
+		<wp:post_name>grid</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type>page</wp:post_type>
+		<wp:comment_status>closed</wp:comment_status>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>All projects in a three-column grid with filter, sorting, search and AJAX pagination.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:sparrow-portfolio/grid {"align":"wide","postsPerPage":9,"columns":3,"showFilter":true,"showFilterCounter":true,"filterAllText":"All","showSortControl":true,"showSearch":true,"showPagination":true,"ajaxEnabled":true,"filterStyle":"chips","sortStyle":"chips","paginationStyle":"chips","thumbnailAspectRatio":"portrait","hoverEffect":"zoom-in","showDate":false} /-->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+	</item>
+	<item>
+		<title>Masonry</title>
+		<wp:post_id>135</wp:post_id>
+		<wp:post_date>2026-12-01 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-12-01 10:00:00</wp:post_date_gmt>
+		<wp:post_name>masonry</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>1</wp:menu_order>
+		<wp:post_type>page</wp:post_type>
+		<wp:comment_status>closed</wp:comment_status>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>The same projects in a Masonry layout that keeps each image in its own proportions, with a Load More button.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:sparrow-portfolio/grid {"align":"wide","layoutType":"masonry","postsPerPage":8,"columns":3,"showFilter":true,"filterAllText":"All Projects","filterStyle":"underline","showPagination":true,"paginationType":"loadmore","paginationAlignment":"center","ajaxEnabled":true,"hoverEffect":"grayscale","showDate":false} /-->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+	</item>
+	<item>
+		<title>List</title>
+		<wp:post_id>136</wp:post_id>
+		<wp:post_date>2026-12-01 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-12-01 10:00:00</wp:post_date_gmt>
+		<wp:post_name>list</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>2</wp:menu_order>
+		<wp:post_type>page</wp:post_type>
+		<wp:comment_status>closed</wp:comment_status>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>A List layout with dividers, category and date, ordered by title.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:sparrow-portfolio/grid {"align":"wide","layoutType":"list","postsPerPage":10,"orderBy":"title","order":"asc","showFilter":true,"filterStyle":"outlined","showPagination":true,"ajaxEnabled":true,"paginationStyle":"outlined"} /-->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+	</item>
+	<item>
+		<title>Carousel</title>
+		<wp:post_id>137</wp:post_id>
+		<wp:post_date>2026-12-01 10:00:00</wp:post_date>
+		<wp:post_date_gmt>2026-12-01 10:00:00</wp:post_date_gmt>
+		<wp:post_name>carousel</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>3</wp:menu_order>
+		<wp:post_type>page</wp:post_type>
+		<wp:comment_status>closed</wp:comment_status>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>A Carousel layout with loop, autoplay and centered slides.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:sparrow-portfolio/grid {"align":"wide","layoutType":"slider","postsPerPage":10,"columns":3,"sliderLoop":true,"sliderAutoplay":true,"sliderAutoplayDelay":3500,"sliderSpeed":600,"sliderCentered":true,"thumbnailAspectRatio":"landscape","metaPosition":"overlay","metaAlign":"bottom-left","showDate":false} /-->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+	</item>
+</channel>
+</rss>

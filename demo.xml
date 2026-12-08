@@ -789,8 +789,8 @@
 		<wp:menu_order>0</wp:menu_order>
 		<wp:post_type>page</wp:post_type>
 		<wp:comment_status>closed</wp:comment_status>
-		<content:encoded><![CDATA[<!-- wp:group {"align":"wide","layout":{"type":"default"}} -->
-<div class="wp-block-group alignwide"><!-- wp:heading {"level":1} -->
+		<content:encoded><![CDATA[<!-- wp:group {"align":"wide","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|30"}}},"layout":{"type":"default"}} -->
+<div class="wp-block-group alignwide" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--30)"><!-- wp:heading {"level":1} -->
 <h1 class="wp-block-heading">Grid</h1>
 <!-- /wp:heading -->
 
@@ -817,8 +817,8 @@
 		<wp:menu_order>1</wp:menu_order>
 		<wp:post_type>page</wp:post_type>
 		<wp:comment_status>closed</wp:comment_status>
-		<content:encoded><![CDATA[<!-- wp:group {"align":"wide","layout":{"type":"default"}} -->
-<div class="wp-block-group alignwide"><!-- wp:heading {"level":1} -->
+		<content:encoded><![CDATA[<!-- wp:group {"align":"wide","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|30"}}},"layout":{"type":"default"}} -->
+<div class="wp-block-group alignwide" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--30)"><!-- wp:heading {"level":1} -->
 <h1 class="wp-block-heading">Masonry</h1>
 <!-- /wp:heading -->
 
@@ -845,17 +845,17 @@
 		<wp:menu_order>2</wp:menu_order>
 		<wp:post_type>page</wp:post_type>
 		<wp:comment_status>closed</wp:comment_status>
-		<content:encoded><![CDATA[<!-- wp:group {"align":"wide","layout":{"type":"default"}} -->
-<div class="wp-block-group alignwide"><!-- wp:heading {"level":1} -->
+		<content:encoded><![CDATA[<!-- wp:group {"align":"wide","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|30"}}},"layout":{"type":"default"}} -->
+<div class="wp-block-group alignwide" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--30)"><!-- wp:heading {"level":1} -->
 <h1 class="wp-block-heading">List</h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>A List layout with category and date, filter with counters, sorting, search and Load More.</p>
+<p>A List layout with category and date, filter with counters, search and Load More.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:sparrow-portfolio/grid {"align":"wide","postsPerPage":9,"showFilter":true,"showPagination":true,"ajaxEnabled":true,"showFilterCounter":true,"paginationType":"loadmore","showSortControl":true,"showSearch":true,"searchRadius":8,"searchButtonRadius":8,"sortRadius":8,"showToolbarDivider":false,"filterStyle":"outlined","layoutType":"list","gap":"40px","thumbnailRadius":{"topLeft":"24px","topRight":"24px","bottomLeft":"24px","bottomRight":"24px"},"hoverEffect":"darken","metaInfoPosition":"right","metaGap":"8px","metaPadding":{"top":"16px","right":"","bottom":"","left":""},"categoryColor":"#6b6b6b","titleFontSize":"28px","titleLetterSpacing":"0em","titleFontFamily":"Inter","titleFontWeight":"700","categoryFontSize":"14px","categoryFontFamily":"Inter","categoryFontWeight":"400","dateSpacing":"40px","dateColor":"#6b6b6b","dateFontSize":"14px","categoryRadius":"6px","hideOn":{"sort":["tablet","mobile"]}} /-->]]></content:encoded>
+<!-- wp:sparrow-portfolio/grid {"align":"wide","postsPerPage":9,"showFilter":true,"showPagination":true,"ajaxEnabled":true,"showFilterCounter":true,"paginationType":"loadmore","showSearch":true,"searchRadius":8,"searchButtonRadius":8,"sortRadius":8,"showToolbarDivider":false,"filterStyle":"outlined","layoutType":"list","gap":"40px","thumbnailRadius":{"topLeft":"24px","topRight":"24px","bottomLeft":"24px","bottomRight":"24px"},"hoverEffect":"darken","metaInfoPosition":"right","metaGap":"8px","metaPadding":{"top":"16px","right":"","bottom":"","left":""},"categoryColor":"#6b6b6b","titleFontSize":"28px","titleLetterSpacing":"0em","titleFontFamily":"Inter","titleFontWeight":"700","categoryFontSize":"14px","categoryFontFamily":"Inter","categoryFontWeight":"400","dateSpacing":"40px","dateColor":"#6b6b6b","dateFontSize":"14px","categoryRadius":"6px","hideOn":{"sort":["tablet","mobile"]}} /-->]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
 		<wp:postmeta>
 			<wp:meta_key>_wp_page_template</wp:meta_key>
@@ -873,8 +873,8 @@
 		<wp:menu_order>3</wp:menu_order>
 		<wp:post_type>page</wp:post_type>
 		<wp:comment_status>closed</wp:comment_status>
-		<content:encoded><![CDATA[<!-- wp:group {"align":"wide","layout":{"type":"default"}} -->
-<div class="wp-block-group alignwide"><!-- wp:heading {"level":1} -->
+		<content:encoded><![CDATA[<!-- wp:group {"align":"wide","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|30"}}},"layout":{"type":"default"}} -->
+<div class="wp-block-group alignwide" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--30)"><!-- wp:heading {"level":1} -->
 <h1 class="wp-block-heading">Carousel</h1>
 <!-- /wp:heading -->
 
